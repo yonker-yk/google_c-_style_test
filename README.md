@@ -1,1 +1,1 @@
-# google_c-_style_test
+# cpp_training
